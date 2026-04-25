@@ -1,0 +1,12 @@
+{
+  "include": [
+    "scripts",
+    "tests"
+  ],
+  "extraPaths": [
+    "scripts"
+  ],
+  "venvPath": ".",
+  "venv": ".venv",
+  "typeCheckingMode": "basic"
+}

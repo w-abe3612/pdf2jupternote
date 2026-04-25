@@ -1,0 +1,10 @@
+{
+  "themes": [
+    {
+      "name": "udemyai_course",
+      "pdf_dir": "data/udemyai_course/pdf",
+      "text_dir": "data/udemyai_course/text",
+      "notebook_dir": "data/udemyai_course/notebooks"
+    }
+  ]
+}
